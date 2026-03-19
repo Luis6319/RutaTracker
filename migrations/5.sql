@@ -1,0 +1,3 @@
+
+ALTER TABLE vehicles ADD COLUMN city TEXT;
+ALTER TABLE vehicles ADD COLUMN state TEXT;

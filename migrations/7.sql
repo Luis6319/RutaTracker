@@ -1,0 +1,2 @@
+
+ALTER TABLE drivers ADD COLUMN is_protected BOOLEAN DEFAULT FALSE;

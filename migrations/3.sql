@@ -1,0 +1,5 @@
+
+ALTER TABLE vehicles ADD COLUMN name TEXT;
+ALTER TABLE vehicles ADD COLUMN color TEXT;
+ALTER TABLE vehicles ADD COLUMN plates TEXT;
+ALTER TABLE vehicles ADD COLUMN fuel_type TEXT;

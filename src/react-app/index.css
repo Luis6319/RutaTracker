@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+
+  /* ── Light mode ─────────────────────────── */
+  :root {
+    --color-bg: #F2F2F7;
+    --color-card: #FFFFFF;
+    --color-elevated: #FFFFFF;
+    --color-surface: #F8F8F8;
+    --color-separator: rgba(60, 60, 67, 0.18);
+    --color-text: #1C1C1E;
+    --color-secondary: #8E8E93;
+  }
+
+  /* ── Dark mode — soft grays, never pure black ── */
+  .dark {
+    --color-bg: #1C1C1E;
+    --color-card: #2C2C2E;
+    --color-elevated: #3A3A3C;
+    --color-surface: #3A3A3C;
+    --color-separator: rgba(255, 255, 255, 0.10);
+    --color-text: #F2F2F7;
+    --color-secondary: rgba(235, 235, 245, 0.60);
+  }
+
+  html {
+    background-color: var(--color-bg);
+    transition: background-color 0.3s ease;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', system-ui, sans-serif;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+@layer utilities {
+
+  /* 0.5px iOS-style divider */
+  .ios-divider {
+    border-bottom: 0.5px solid var(--color-separator);
+  }
+
+  /* Semantic background helpers (use in className) */
+  .bg-theme-bg {
+    background-color: var(--color-bg);
+  }
+
+  .bg-theme-card {
+    background-color: var(--color-card);
+  }
+
+  .bg-theme-elevated {
+    background-color: var(--color-elevated);
+  }
+
+  .bg-theme-surface {
+    background-color: var(--color-surface);
+  }
+
+  /* Semantic text helpers */
+  .text-theme {
+    color: var(--color-text);
+  }
+
+  .text-theme-secondary {
+    color: var(--color-secondary);
+  }
+
+  /* Separator border */
+  .border-theme {
+    border-color: var(--color-separator);
+  }
+}
